@@ -57,6 +57,7 @@ const personalSchema = z.object({
   links: z.object({
     twitter: z.string().min(1),
     github: z.string().min(1),
+    linkedin: z.string().min(1),
     mail: z.string().min(1),
   }),
   tldr: z.array(tldrItemSchema),
