@@ -1,5 +1,6 @@
 ---
 title: "脆弱性を見つけるとお金がもらえるらしい"
+hidden: true
 tags:
   - "Bug Bounty"
   - "Firefox"
