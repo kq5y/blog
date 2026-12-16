@@ -31,9 +31,9 @@ const hasTwitterEmbeds = body.includes('class="twitter-tweet"');
 
 const postUrl = `${METADATA.url}/posts/${post.slug}/`;
 const encodedUrl = encodeURIComponent(postUrl);
-const encodedTitle = encodeURIComponent(`${post.title} - ${METADATA.title}`);
+const shareText = encodeURIComponent(`${post.title}\n${postUrl}`);
 
-const twitterUrl = `https://x.com/intent/post?url=${encodedUrl}&text=${encodedTitle}`;
+const twitterUrl = `https://x.com/intent/post?text=${shareText}`;
 const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`;
 
 const frontmatter = renderer.remarkPluginFrontmatter as {
