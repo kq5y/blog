@@ -114,6 +114,19 @@
     }
   }
 
+  aside[data-callout="warning"] {
+    padding: 0.875rem 1rem;
+    border: 1px solid #e6bd68;
+    border-radius: 0.5rem;
+    background: #fffbeb;
+
+    > strong {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: #854d0e;
+    }
+  }
+
   blockquote {
     margin: 1.5rem 0;
     padding: 1rem;

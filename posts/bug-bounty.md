@@ -6,7 +6,10 @@ tags:
   - "Advent Calendar"
 ---
 
-> **⚠️ 注意**　この記事はAI slopです。真に受けないでください。
+<aside role="note" data-callout="warning">
+  <strong><span aria-hidden="true">⚠︎</span> 注意</strong>
+  この記事はAI slopです。真に受けないでください。
+</aside>
 
 こんにちは、kq5yです。[coins Advent Calendar 2026](https://adventar.org/calendars/13097) の16日目を担当します。
 
